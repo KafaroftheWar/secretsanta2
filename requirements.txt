@@ -1,0 +1,5 @@
+# Тайный Санта — зависимости (Python 3.10+)
+aiogram>=3.13,<4.0         # Telegram Bot API (aiogram 3.x)
+aiosqlite>=0.20,<1.0       # асинхронный SQLite
+python-dotenv>=1.0,<2.0    # чтение .env
+tzdata>=2024.1,<2027.0    # часовые пояса для Windows
